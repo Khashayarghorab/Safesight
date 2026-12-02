@@ -1,5 +1,12 @@
 # Assets and provenance
 
+## SafeSight app preview
+
+`public/images/safesight-app-sign-in.jpg` is a 1280 x 720 screenshot of the public
+SafeSight app sign-in page at https://app.safesight.ca/login, captured December 2, 2026.
+It contains no account information. The homepage labels it as the sign-in screen;
+it is served locally and does not embed the app or its login form.
+
 ## Supplied brand materials
 
 The original SafeSight horizontal SVG is used unchanged in `public/brand/safesight.svg`. The white variant changes only the fill, as permitted by the supplied guide. The favicon uses the original path with a viewBox around the existing geometric S symbol; no mark geometry was redrawn.

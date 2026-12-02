@@ -1,8 +1,12 @@
-# SafeSight – Safety Through Intelligence
+# SafeSight - Safety Through Intelligence
 
 A complete responsive Next.js + TypeScript + Tailwind business website configured for static hosting with GitHub Pages and the canonical domain safesight.ca.
 
 ## What is included
+
+- Direct app access at https://app.safesight.ca from the header, mobile menu, and footer.
+- Homepage app introduction with a public sign-in screenshot and an access inquiry link.
+- App access is separate from the smart-glasses features still in development.
 
 - Home, Technology, About, Contact, Privacy Policy, and custom 404 pages.
 - Supplied official logo and black / white / safety-yellow identity.
