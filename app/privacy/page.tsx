@@ -8,7 +8,7 @@ export const metadata = pageMetadata(
 );
 export default function Privacy() {
   return <>
-    <PageIntro label="Website privacy" title="Website privacy policy"><p>Website privacy notice � Updated December 2, 2026</p></PageIntro>
+    <PageIntro label="Website privacy" title="Website privacy policy"><p>Website privacy notice &middot; Updated December 2, 2026</p></PageIntro>
     <div className="container privacy-layout section">
       <nav className="privacy-nav" aria-label="Privacy sections"><span className="mono">ON THIS PAGE</span><a href="#scope">This website</a><a href="#inquiries">Your inquiry</a><a href="#tracking">Hosting & external content</a><a href="#retention">Email & retention</a><a href="#pilots">Future pilots</a><a href="#privacy-contact">Questions & requests</a></nav>
       <article className="prose">

@@ -43,7 +43,7 @@ const socialProfiles = [
 export function Footer() {
   return <footer className="site-footer">
     <div className="container footer-main">
-      <div className="footer-brand"><Link className="brand" href="/" aria-label="SafeSight home"><img src="/brand/safesight-white.svg" width="2172" height="724" alt="SafeSight" /></Link><p>Safety Through<br />Intelligence</p><span className="mono muted">WEARABLE AI � HUMAN-LED SAFETY</span>
+      <div className="footer-brand"><Link className="brand" href="/" aria-label="SafeSight home"><img src="/brand/safesight-white.svg" width="2172" height="724" alt="SafeSight" /></Link><p>Safety Through<br />Intelligence</p><span className="mono muted">WEARABLE AI &middot; HUMAN-LED SAFETY</span>
         <nav aria-label="SafeSight social media" className="mt-4 flex flex-wrap gap-1">
           {socialProfiles.map(({ name, href, icon }) => (
             <a key={icon} href={href} aria-label={`SafeSight on ${name}`} title={name}
@@ -58,6 +58,6 @@ export function Footer() {
       <div className="footer-column"><p className="footer-label">Explore</p>{navigation.slice(1).map(({ href, label }) => <Link key={href} href={href}>{label}</Link>)}<a href={site.appUrl}>SafeSight app</a></div>
       <div className="footer-column footer-contact"><p className="footer-label">Let's build something meaningful.</p><a href={`mailto:${site.email}`} className="footer-email">{site.email}<Icon name="diagonal" /></a><p>For research conversations,<br />and technology collaboration.</p><span className="development-tag"><span className="status-dot" />In development</span></div>
     </div>
-    <div className="container footer-bottom"><span>c {new Date().getFullYear()} SafeSight</span><Link href="/privacy/">Privacy Policy</Link><a href="#main" className="back-top">Back to top <Icon name="arrow" /></a></div>
+    <div className="container footer-bottom"><span>&copy; {new Date().getFullYear()} SafeSight</span><Link href="/privacy/">Privacy Policy</Link><a href="#main" className="back-top">Back to top <Icon name="arrow" /></a></div>
   </footer>;
 }
