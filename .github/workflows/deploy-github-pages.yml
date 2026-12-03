@@ -20,7 +20,7 @@ jobs:
           node-version: '24'
       - run: npm install --global pnpm@11.25.0
       - run: pnpm install --frozen-lockfile
-      - run: pnpm typecheck && pnpm build
+      - run: node --test scripts/analytics.test.cjs && pnpm typecheck && pnpm build
         env:
           NEXT_PUBLIC_CONTACT_EMAIL: ${{ vars.NEXT_PUBLIC_CONTACT_EMAIL }}
       - run: touch out/.nojekyll
