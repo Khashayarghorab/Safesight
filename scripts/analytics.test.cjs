@@ -37,6 +37,11 @@ test('rebuilds app events without content, identifiers, raw URLs or SDK person p
   assert.equal(filtered.properties.page, '/p/:project/assistant');
   assert.equal(filtered.properties.duration_ms, 1523);
   assert.equal(filtered.properties.distinct_id, '$posthog_cookieless');
+  assert.equal(filtered.properties.token, 'phc_rfkckTUCYKfyCj79cDn8oEZaK9tGKcWBf8eRK7yCeP7g');
+  assert.equal(filtered.properties.$cookieless_mode, true);
+  assert.equal(filtered.properties.$epp, false);
+  const topLevel = config.before_send({ event: '$pageview', $set: { email: 'private@example.test' }, properties: {} });
+  assert.ok(!JSON.stringify(topLevel).includes('private@example.test'));
 });
 test('only approved event names and error categories pass', () => {
   const { config } = browser();
